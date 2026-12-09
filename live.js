@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://s1hj.shop/3/rd.php?url=/o/0hNVlx1aas5");
+  window.location.replace("https://smotrim-filmix.xyz/Dela-2026-H7nd/7642");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
